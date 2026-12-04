@@ -1,0 +1,6 @@
+{
+  "name": "Khám Phá Di Sản Huế",
+  "description": "Khám phá di sản, kiến trúc cung đình, làng nghề truyền thống và ẩm thực đặc trưng của Cố đô Huế cùng công cụ lập lộ trình cá nhân.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
